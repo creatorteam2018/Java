@@ -1,0 +1,6 @@
+{
+  "name": "CipherDrop",
+  "description": "End-to-end encrypted web rooms for transferring huge text payloads up to 100 MB between devices over standard HTTPS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
